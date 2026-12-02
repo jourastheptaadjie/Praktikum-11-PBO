@@ -13,7 +13,7 @@ To-Do List Kuliah merupakan aplikasi desktop sederhana yang dibuat menggunakan *
 
 ### 1. Tampilan utama aplikasi
 
-![Tampilan utama To-Do List](screenshots/tampilan-utama.png)
+![Tampilan utama To-Do List](screenshots/tampilanutama.png)
 
 ### 2. Tampilan tambah tugas
 
